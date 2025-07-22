@@ -1,0 +1,10 @@
+# .dockerignore
+.git
+.gitignore
+.vscode
+Dockerfile
+docker-compose.yml
+node_modules
+*.log
+*.swp
+desktop.ini

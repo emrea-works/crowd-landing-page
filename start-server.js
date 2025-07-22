@@ -1,6 +1,7 @@
-var liveServer = require("live-server");
+const liveServer = require("live-server");
+
 liveServer.start({
-	port: 88, 
+	port: process.env.PORT || 80, 
 	browser: "Chrome", 
 	verbose: true, 
 	wait: 1000, 
